@@ -1,6 +1,9 @@
 # GPT TalkEnhancer
 
-GPT TalkEnhancer 是一个面向 **Codex / ChatGPT Desktop + Codex++** 的轻量增强项目，当前稳定运行线为 **v0.5.3**。
+> **项目已终止维护（2026-12-26）**
+> 最后一个稳定版本为 v0.5.3。v0.5.4 仅为研究记录，v0.6 重构及插件化计划已取消。以下文档仅供历史参考，不再提供更新或兼容性支持。
+
+GPT TalkEnhancer 是一个面向 **Codex / ChatGPT Desktop + Codex++** 的轻量增强项目，最后的稳定版本为 **v0.5.3**。
 
 它专注于两个核心能力：
 
@@ -22,7 +25,7 @@ GPT TalkEnhancer 是一个面向 **Codex / ChatGPT Desktop + Codex++** 的轻量
 | Prompt Library | 新建、编辑、收藏、搜索并插入常用提示词 |
 | Desktop UI Integration | Shadow DOM 隔离 UI，支持媒体页隐藏、右侧 pane 避让和 conversation viewport 布局 |
 
-## 当前状态
+## 停止维护时的状态
 
 **v0.5.3 / stable**
 
@@ -278,9 +281,9 @@ GPT TalkEnhancer 以 **GNU General Public License v3.0 or later** 发布。详�
 
 ## 已知问题
 
-当前问题与历史修复记录见 docs/KNOWN-ISSUES.zh-CN.md。v0.5.2 后续实机使用发现问题并已回退；其后的稳定性修复已在 v0.5.3 收口。v0.5.4 Research 已封存 Work Official Marker 验证结果，并因 Chat Timeline repair 风险停止继续堆叠 heuristic；下一阶段改为 v0.6 Architecture Reset。
+当前问题与历史修复记录见 docs/KNOWN-ISSUES.zh-CN.md。v0.5.2 后续实机使用发现问题并已回退；其后的稳定性修复已在 v0.5.3 收口。v0.5.4 Research 已封存 Work Official Marker 验证结果，并因 Chat Timeline repair 风险停止继续堆叠 heuristic；原定的 v0.6 Architecture Reset 已取消。
 
-## Roadmap
+## 历史路线图（未完成计划已取消）
 
 - v0.5.3：Recovery & Consolidation，已完成并冻结为当前稳定基线。详见 docs/V0.5.3-FINAL-ACCEPTANCE.zh-CN.md。
 - v0.5.4：Fast Path Research，已完成研究收口，不发布 runtime/tag。Work Official Marker 已跨 3 个真实 Work 验证，Chat research 因 Timeline blocker 暂停。最终结果见 docs/V0.5.4-RESEARCH-CLOSEOUT.zh-CN.md；详细过程见 docs/V0.5.4-OFFICIAL-MARKER-RESEARCH-CHECKPOINT.zh-CN.md。
